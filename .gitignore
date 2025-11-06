@@ -1,0 +1,11 @@
+# Carpetas
+venv/
+__pycache__/
+input/
+output/
+.DS_Store
+
+# Modelos y audios grandes
+*.onnx
+*.mp3
+*.wav
